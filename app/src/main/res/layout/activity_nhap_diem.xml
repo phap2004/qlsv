@@ -1,0 +1,53 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Spinner chọn môn học -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn môn dạy:" />
+
+    <Spinner
+        android:id="@+id/spinnerMonHoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- ListView sinh viên -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sinh viên đã đăng ký:" />
+
+    <ListView
+        android:id="@+id/listViewSinhVien"
+        android:layout_width="match_parent"
+        android:layout_height="450dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Thông tin nhập điểm -->
+    <TextView
+        android:id="@+id/txtThongTin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chọn sinh viên để nhập điểm"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtDiem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập điểm"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnThemDiem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm / Sửa điểm" />
+</LinearLayout>

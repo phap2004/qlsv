@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/edtMasv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mã sinh viên" />
+
+        <EditText
+            android:id="@+id/edtHoten"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Họ tên" />
+
+        <EditText
+            android:id="@+id/edtNgaysinh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ngày sinh (dd/MM/yyyy)" />
+
+        <EditText
+            android:id="@+id/edtCCCD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="CCCD" />
+
+        <Spinner
+            android:id="@+id/spnMalop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnthemsv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thêm" />
+
+            <Button
+                android:id="@+id/btnxoasv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Xoá"
+                android:layout_marginStart="10dp" />
+
+            <Button
+                android:id="@+id/btnsuasv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sửa"
+                android:layout_marginStart="10dp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edttimsv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tìm mã sinh viên..." />
+
+        <Button
+            android:id="@+id/btnTimsv"
+            android:layout_width="369dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"
+            android:text="Tìm" />
+        <Button
+            android:id="@+id/btnResetPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đặt lại mật khẩu"
+            android:layout_marginBottom="8dp" />
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TableLayout
+                    android:id="@+id/tableSinhVien"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:padding="8dp">
+
+                    <!-- Hàng tiêu đề -->
+                    <TableRow>
+                        <TextView
+                            android:text="Mã SV"
+                            android:textStyle="bold"
+                            android:padding="8dp"/>
+                        <TextView
+                            android:text="Họ tên"
+                            android:textStyle="bold"
+                            android:padding="8dp"/>
+                        <TextView
+                            android:text="Ngày sinh"
+                            android:textStyle="bold"
+                            android:padding="8dp"/>
+                        <TextView
+                            android:text="Lớp"
+                            android:textStyle="bold"
+                            android:padding="8dp"/>
+                        <TextView
+                            android:text="cccd"
+                            android:textStyle="bold"
+                            android:padding="8dp"/>
+                    </TableRow>
+                </TableLayout>
+            </HorizontalScrollView>
+        </ScrollView>
+    </LinearLayout>
+</ScrollView>

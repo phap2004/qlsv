@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Nhập thông tin môn học -->
+        <EditText
+            android:id="@+id/edtMamon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mã môn học"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/edtTenmon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tên môn học"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/edtTinchi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Số tín chỉ"
+            android:inputType="number" />
+        <!-- Tìm kiếm môn học -->
+        <EditText
+            android:id="@+id/txtTimMon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhập tên môn học cần tìm"
+            android:inputType="text"
+            android:layout_marginTop="12dp" />
+
+        <!-- Các nút chức năng -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btnThemMon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thêm" />
+
+            <Button
+                android:id="@+id/btnSuaMon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sửa"
+                android:layout_marginLeft="8dp"/>
+
+            <Button
+                android:id="@+id/btnXoaMon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Xoá"
+                android:layout_marginLeft="8dp"/>
+
+            <Button
+                android:id="@+id/btnTimMon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tìm"
+                android:layout_marginLeft="8dp"/>
+        </LinearLayout>
+        <!-- Danh sách môn học -->
+    <ListView
+        android:id="@+id/lvMonhoc"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
+
